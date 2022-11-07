@@ -66,3 +66,5 @@ _With all of the code installed, all that is left is to run the program!_
   * After a few seconds, SCC's GUI should pop up
 
 _You are now ready to begin using SimpylCellCounter!_
+
+Check out the [Detailed Usage Guide](Detailed-Usage)
