@@ -1,3 +1,10 @@
+**Page Contents**
+* [Dependencies](#dependencies)
+* [Environment and code packages](#environment-and-code-packages)
+* [Downloading SCC](#downloading-scc)
+* [Starting SCC](#starting-scc)
+
+---
 ### Dependencies
 SCC requires a Python distribution to be installed.
 
