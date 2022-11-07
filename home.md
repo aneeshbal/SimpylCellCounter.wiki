@@ -1,9 +1,9 @@
 # SimpylCellCounter
-### A python tool for automated cell counting
+**A python tool for automated cell counting**
 
-[Installaion and quick start guide]()
+[Installaion and quick start guide](Installation-and-Quick-Start)
 
-[Detailed usage guide]()
+[Detailed usage guide](Detailed-Usage-Guide)
 
 SimpylCellCounter (SCC) provides an easy, fast, and reliable method for [automatically counting cells]() in bright-field and fluorescent images as well as [identifying co-expressing cells]() across multiple fluorescent channels. SCC serves as an algorithmically consistent method for quantifying images of cells, and its graphical user interface (GUI) is designed for ease of use.
 
