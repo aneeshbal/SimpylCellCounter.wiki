@@ -1,5 +1,4 @@
-Page Contents
-
+**Page Contents**
 * [Starting SCC](#starting-scc)
 * [Batch Mode and Preview Mode Parameters](#batch-mode-and-preview-mode-parameters)
   * [Spreads Only](#spreads-only)
