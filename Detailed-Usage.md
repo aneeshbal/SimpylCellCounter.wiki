@@ -35,6 +35,15 @@ Page Contents
   * After a few seconds, SCC's GUI should pop up
 
 ---
+## Editing and Saving Parameters
+Parameters can all be adjusted in the current instance of SCC, but their states will not be saved across instances. However, parameters can be exported and stored in a .ini config file which can then be imported into another instance.
+
+To export the current parameters, select the Config dropdown at the top left of the GUI. Then select Export and choose a file name and location.
+
+To import a past set of parameters, select Import in the Config dropdown and navigate to the desired file.
+* **Note:** Old config files may not work after you update SCC. However, parameters can still be manually retrieved from config files by opening them in a text editor such as NotePad or TextEdit.
+
+---
 ## Batch Mode and Preview Mode Parameters
 ![image](https://user-images.githubusercontent.com/38331558/200382658-98793700-654e-4b65-9905-828bd68d7b7d.png)
 
