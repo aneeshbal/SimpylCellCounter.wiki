@@ -44,11 +44,10 @@ To import a past set of parameters, select Import in the Config dropdown and nav
 
 ---
 ## Batch Mode and Preview Mode Parameters
-![image](https://user-images.githubusercontent.com/38331558/200382658-98793700-654e-4b65-9905-828bd68d7b7d.png)
+![image](https://user-images.githubusercontent.com/38331558/200382658-98793700-654e-4b65-9905-828bd68d7b7d.png)<BR>
+_Preview Mode allows the user to select a single image which SCC will quickly analyze and give a detailed visual output. Use to determine whether your parameters are well tuned to your data set._
 
-Preview Mode allows the user to select a single image which SCC will quickly analyze and give a detailed visual output. Use to determine whether your parameters are well tuned to your data set.
-
-Batch Mode allows the user to select a folder within which SCC will analyze all images and output cell counts and summary data for each.
+_Batch Mode allows the user to select a folder within which SCC will analyze all images and output cell counts and summary data for each._
 
 
 ### Spreads Only
@@ -86,9 +85,8 @@ Batch Mode allows the user to select a folder within which SCC will analyze all 
 
 ---
 ## Co-expression Parameters
-![image_2022-11-07_135615511](https://user-images.githubusercontent.com/38331558/200391897-ce41b297-868a-4044-abd5-578ba6381a2f.png)
-
-The Co-expression tab serves to identify cells that appear in the same locations on previously analyzed datasets run with the Channel Identifier parameter filled in.
+![image_2022-11-07_135615511](https://user-images.githubusercontent.com/38331558/200391897-ce41b297-868a-4044-abd5-578ba6381a2f.png)<BR>
+_The Co-expression tab serves to identify cells that appear in the same locations on previously analyzed datasets run with the Channel Identifier parameter filled in._
 
 **IMPORTANT:** When analyzing tissue for co-expression, images of the same tissue _must_ have the _exact same_ name, other than the Channel Identifier for each.
 * E.g., if analyzing a dataset of cFos and CTB images, file names could look like `subj45_vHPP_4_L_cFOS.png` and `subj45_vHPP_4_L_CTB.png`.
@@ -99,4 +97,4 @@ The Co-expression tab serves to identify cells that appear in the same locations
 
 ### Add Contours to Output Images
 * Checkbox
-* Co-expression mode will add co-expression contours and counts to existing output images. If no output images exist yet, it will generate them, but only co-expressing cells will be outlined and counted.
+* Co-expression Analysis will create new output images with co-expressing cells outlined. If output images already exist from Batch Mode runs, co-expression will add on to them; otherwise, the new output images will have only co-expressing cells outlined.
