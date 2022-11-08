@@ -23,7 +23,7 @@ Preview Mode analyzes one image and outputs a detailed visual overview of how SC
 
 **Interpretation of each image:**
 * Source
-  * The input image
+  * The input image in grayscale. Brightness will be inverted if Fluorescent is selected.
 * Truncated
   * Pixels brighter than the mode background pixel value have been made equivalent to that value, reducing noise.
 * After Threshold
@@ -74,12 +74,14 @@ If Batch Mode is run with Spread Only selected, the Counts and Average Areas col
 ---
 ## Co-expression Analysis
 ### Co-expression Images
-> IMAGE
+![image_2022-11-08_103905075](https://user-images.githubusercontent.com/38331558/200609054-990e0e93-b0ac-448c-95ab-b3c0d4bbbdd3.png)
 
 These images are the same as the Final output image from [Preview Mode](#preview-mode), with co-expressing cells additionally outlined in white.
 
+**Note:** Co-expression is reported for each image, meaning images from separate channels can be cross-checked to ensure overlapping cells were identified from the perspective of both channels.
+
 ### Co-expression csv file
-> IMAGE
+![image_2022-11-08_104250259](https://user-images.githubusercontent.com/38331558/200609901-5c054a3c-16c9-4af2-b2fc-0868ba98ad90.png)
 
 Co-expression Analysis reports the overlapping contours in each image across _all_ selected channels.
 
@@ -91,4 +93,4 @@ Co-expression Analysis reports the overlapping contours in each image across _al
 * Average Area
   * Average area of counted cells that appeared on all selected channels.
 
-**Note:** Co-expression is reported for each image, meaning images from separate channels can be cross-checked to ensure overlapping cells were identified from the perspective of both channels.
+**Note:** Co-expression is reported for each image, meaning images from separate channels can be cross-checked to ensure overlapping cells were identified from the perspective of both channels. _(Notice rows 9 and 30 in the image are of the same tissue and have different counts)_
