@@ -1,15 +1,15 @@
 ### v2.0.0
+* Package differences from following version:
+  * None
+
+### v2.1.0 
+**_Current Master and Development_**
 * Required modules:
   * `pandas`
   * `opencv-python`
   * `matplotlib`
   * `configparser`
   * `PySimpleGUI`
-
-### v2.1.0 
-**_Current Master and Development_**
-* Module changes from previous:
-  * None
 
 * Feature changes:
   * Replaced Absolute, Relative, and Difference threshold methods with a single adaptive threshold method.
