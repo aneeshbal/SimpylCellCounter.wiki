@@ -74,4 +74,5 @@ _With all of the code installed, all that is left is to run the program!_
 
 _You are now ready to begin using SimpylCellCounter!_
 
+---
 Check out the [Detailed Usage Guide](Detailed-Usage)
