@@ -98,3 +98,6 @@ _The Co-expression tab serves to identify cells that appear in the same location
 ### Add Contours to Output Images
 * Checkbox
 * Co-expression Analysis will create new output images with co-expressing cells outlined. If output images already exist from Batch Mode runs, co-expression will add on to them; otherwise, the new output images will have only co-expressing cells outlined.
+
+---
+For help interpreting SCC's outputs, check out [SCC Outputs](SCC-Outputs)
