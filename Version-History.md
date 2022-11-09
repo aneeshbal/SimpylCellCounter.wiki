@@ -4,11 +4,11 @@
 ---
 ### v2.0.0
 _Development: &nbsp;08/14/2022_<BR>
-_Master: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;08/14/2022_
+_Master: &emsp; &emsp; &ensp;08/14/2022_
 
 ### v2.1.0
 _Development: &nbsp;10/27/2022_<BR>
-_Master: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;11/07/2022_
+_Master: &emsp; &emsp; &ensp;11/07/2022_
 * Package changes from previous version:
   * None
 
