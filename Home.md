@@ -1,7 +1,7 @@
 # SimpylCellCounter
 **A python tool for automated cell counting**
 
-[Installaion and quick start guide](Installation-and-Quick-Start)
+[Installation and quick start guide](Installation-and-Quick-Start)
 
 [Detailed usage guide](Detailed-Usage)
 
